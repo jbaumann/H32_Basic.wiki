@@ -8,6 +8,8 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 
 [[The First Start - Captive Portal]]
 
+[[Normal Operation]]
+
 [[Getting to the Configuration Portal]]
 
 [[Configuring the Firmware]]
