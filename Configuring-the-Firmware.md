@@ -90,10 +90,13 @@ Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_mqtt.png" width=50%>
 
 # NTP Configuration
+The NTP configuration allows you to set the NTP server from which you request the current time and date (only during the portal mode), the timezone offset and the daylight offset for the location where the H32 is placed. If you don't know it, simply look it up for your area (or look into the next Unix system's configuration).
 
 |Option|Description|
 |---|---|
-|||
+|NTP Server|The NTP server used to request the time information.|
+|NTP Timezone Offset|The offset of the timezone you are in.|
+|NTP Daylight Offset|The offset in hours when daylight saving time is active (whether it is active is determined by the NTP server).|
 
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_ntp.png" width=50%>
