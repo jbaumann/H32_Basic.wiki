@@ -9,3 +9,5 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 [[User Extensions]]
 
 [[Firmware Details]]
+
+[[Compensating Measurement Errors]]
