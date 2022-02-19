@@ -10,12 +10,12 @@ This block of options contains the basic configuration.
 
 |Option|Description|
 |---|---|
-|Device Name||
+|Device Name|The name of the device is used for the captive portal, as the WiFi device name and for the OTA identification. The default is the prefix "H32-" followed by a unique identifier for each ESP32 (part of the MAC address).|
 |LED Pin| This pin is used for the LED signaling the current state. Can be turned off with the value 0.|
 |Additional Trigger Pin|If this pin is set and not 0, it is used as an additional trigger pin to enter the portal mode. You can connect a button to GND or simply connect the pin to GND using a cable.|
 |WeFi Connection Timeout| The WiFi connection timeout determines how long the H32_Basic tries to connect to the network before giving up. If the connection attempt was unsuccessful, dynamic backoff will be used to determine the sleep time.|
 
-Here is a screenshot of my test configuration:
+Here is a screenshot of my test configuration:<br/>
 <img src="miscellaneous/page_config_basic.png" width=50%>
 
 # RTC Configuration
@@ -24,7 +24,7 @@ Here is a screenshot of my test configuration:
 |---|---|
 |||
 
-Here is a screenshot:
+Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_rtc.png" width=50%>
 
 Configuration of the Voltage Measurements
@@ -33,7 +33,7 @@ Configuration of the Voltage Measurements
 |---|---|
 |||
 
-Here is a screenshot:
+Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_measurements.png" width=50%>
 
 # Service Configuration
@@ -42,7 +42,7 @@ Here is a screenshot:
 |---|---|
 |||
 
-Here is a screenshot:
+Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_services.png" width=50%>
 
 # MQTT Configuration
@@ -51,7 +51,7 @@ Here is a screenshot:
 |---|---|
 |||
 
-Here is a screenshot:
+Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_mqtt.png" width=50%>
 
 # NTP Configuration
@@ -60,5 +60,5 @@ Here is a screenshot:
 |---|---|
 |||
 
-Here is a screenshot:
+Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_ntp.png" width=50%>
