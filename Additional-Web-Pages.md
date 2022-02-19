@@ -16,3 +16,8 @@ This page is reachable from the Firmware configuration page, or directly using t
 
 <img src="miscellaneous/page_devices.png" width=30%>
 
+By pressing the button "Set RTC Time" the RTC will be set to the then current NTP time.
+
+As you can see in the screenshot, RTC time and NTP time differ by quite a few seconds. At the time of the screenshot, the RTC ran roughly 2 weeks without synchronization. Since the accuracy of the RTC is limited, these two times will always diverge. For all practical matters, this is of no consequence.
+
+If you need more accuracy you can use the calibration and offset registers of the RTC, but this has to be done by hand. Contact me if you need help.
