@@ -6,5 +6,8 @@ The portal allows to configure all the parameters using the URL "/params". At th
 
 This page is reachable from the Firmware configuration page, or directly using the URL "/i2c_scan". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
 
+<img src="miscellaneous/page_i2c_scan.png" width=50%>
 
 # The Current Measurements
+
+<img src="miscellaneous/page_devices.png" width=50%>
