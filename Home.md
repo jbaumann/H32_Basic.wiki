@@ -16,6 +16,8 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 
 [[Additional Web Pages]]
 
+[[Updating the Firmware]]
+
 [[User Extensions]]
 
 [[Firmware Details]]
