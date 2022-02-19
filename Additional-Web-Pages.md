@@ -8,9 +8,11 @@ This page is reachable from the Firmware configuration page, or directly using t
 
 <img src="miscellaneous/page_i2c_scan.png" width=30%>
 
-# The Current Measurements
+The device on I2C address 0x39 is the RTC, and the device on I2C address 0x59 is the AHT10 sensor.
 
-bla bla
+# Measurements
+
+This page is reachable from the Firmware configuration page, or directly using the URL "/i2c_scan". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
 
 
-<img src="miscellaneous/page_devices.png" width=50%>
+<img src="miscellaneous/page_devices.png" width=30%>
