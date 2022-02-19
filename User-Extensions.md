@@ -6,7 +6,7 @@ To prepare a user extension, rename the file the `MyCoolExtension.ino` and move 
 
 # Implementation
 
-The extension mechanism allows you to implement callback functions at specific times during the normal operation of the H32_Basic firmware. We have the following methods:
+The extension mechanism allows you to implement callback functions at specific times during the normal operation of the H32_Basic firmware. We have the following methods that are called during the respective execution phase:
 
 |Method| Explanation|
 |---|---|
@@ -30,4 +30,4 @@ If you want to ensure that your extension is added to the end of the queue, then
 ```
   Extension *extension = new UserExtension(true);
 ```
-This makes sense if you have multiple extensions registered and want to e.g., correlate the data of the others during the collect()-phase, or if you want to display the data on a connected display.
+This makes sense if you have multiple extensions registered and want to e.g., correlate the data of the others during the `collect()`-phase, or if you want to display the data on a connected display (and don't ask my why you'd want to connect a display).
