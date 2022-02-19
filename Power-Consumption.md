@@ -14,6 +14,7 @@ The following graph shows the H32-board in low-power mode:
 
 <img src="miscellaneous/esp_rtc.png" width=100%>
 
-The measurements shown here have been taken by me using a Nordic Seumiconductors Power Profiler Kit II (no affiliation).
+## Disclaimer
+The measurements shown here have been taken by me using a Nordic Semiconductors Power Profiler Kit II (no affiliation).
 
 
