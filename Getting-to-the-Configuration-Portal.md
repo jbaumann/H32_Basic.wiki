@@ -10,3 +10,21 @@ If you have configured an alternative trigger pin, then pulling this pin to GND 
 
 # The Main Portal Page
 
+The main portal page looks as follows:
+
+<img src="miscellaneous/page_main.png" width=30%>
+
+The buttons have the following meaning:
+
+|Button|Meaning|
+|---|---|
+|Configure WiFi| |
+|Setup|---|
+|Info|---|
+|Restart|---|
+|Update|---|
+|Erase|---|
+
+
+
+
