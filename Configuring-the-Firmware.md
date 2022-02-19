@@ -59,19 +59,32 @@ Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_measurements.png" width=50%>
 
 # Service Configuration
+The H32_Basic firmware can send its data to different cloud services. These take additional data which can be entered in the *API key field* and the *API Additional Value* field.
+
+Only one cloud service is configurable. MQTT can be used in parallel, though.
 
 |Option|Description|
 |---|---|
-|||
+|Service Type|The service type can be chosen from the dropdown menu.|
+|API Key|The API key is the general key that allows write access to different feeds|
+|API Additional Value|The additional value differs from service to service but generally identifies a specific feed|
 
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_services.png" width=50%>
 
 # MQTT Configuration
 
+MQTT configuration is straightforward and offers the server name and port, a topic with a maximum length of 100 characters (as specified for MQTT), the user and password if needed. If your MQTT server doesn't use access control, leave these fields blank.
+
+The measurements will be written under the given topic as a JSON document. This document contains a list of data points for every measurement type (e.g. "temperature: [{21.2}]"), even though currently only one data point is used. This allows to send multiple data points if necessary (e.g., in a user extension).
+
 |Option|Description|
 |---|---|
-|||
+|MQTT Server|The MQTT server. This can be either a DNS name or an IP address.|
+|MQTT Port|The port is generally 1883, but you can configure a different port, if necessary.|
+|MQTT Topic|The MQTT topic can be up to 100 characters long.|
+|MQTT User|The MQTT user. Leave blank if not needed.|
+|MQTT Password|The MQTT password. Leave blank if not needed.|
 
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_mqtt.png" width=50%>
