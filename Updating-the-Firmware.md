@@ -1,0 +1,1 @@
+The firmware can be updated while the configuration portal is running.
