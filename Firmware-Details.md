@@ -1,0 +1,3 @@
+As soon as I have the time I will describe the inner workings of the firmware on this page.
+
+But don't count on it in the immediate future...
