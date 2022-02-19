@@ -18,12 +18,12 @@ The buttons have the following meaning:
 
 |Button|Meaning|
 |---|---|
-|Configure WiFi| |
-|Setup|---|
-|Info|---|
-|Restart|---|
-|Update|---|
-|Erase|---|
+|Configure WiFi| This leads to a page where you can enter / update your WiFi configuration|
+|Setup| This is the main configuration page containing all firmware configuration options |
+|Info| Here you get a page that shows a lot of information of the ESP and of the WiFi connection|
+|Restart| This button resets the ESP32 |
+|Update| This button allows to select a new firmware on your computer to upload the the H32 board|
+|Erase| This button deletes the configuration information |
 
 
 
