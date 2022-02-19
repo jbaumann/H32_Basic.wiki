@@ -4,7 +4,7 @@ The portal allows to configure all the parameters using the URL "/params". At th
 
 # The I2C Scanner
 
-This page is reachable from the Firmware configuration page, or directly using the URL "/i2c_scan". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
+This page is reachable from the Firmware configuration page by clicking on the link "Scan I2C Bus", or directly using the URL "/i2c_scan". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
 
 <img src="miscellaneous/page_i2c_scan.png" width=30%>
 
@@ -12,7 +12,7 @@ The device on I2C address 0x39 is the RTC, and the device on I2C address 0x51 is
 
 # Measurements
 
-This page is reachable from the Firmware configuration page, or directly using the URL "/devices". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
+This page is reachable from the Firmware configuration page "Show Device Readings (and set RTC)", or directly using the URL "/devices". Every time you call it, a new scan is initiated. The H32 without additional I2C devices should show the following:
 
 <img src="miscellaneous/page_devices.png" width=30%>
 
