@@ -4,7 +4,7 @@ The ESP32 has a deep-sleep mode that allows it to reduce its current draw to aro
 
 The following graph shows the ESP32 on the H32-board in deep sleep:
 
-<img src="miscellaneous/esp_deep_sleep.png" width=50%>
+<img src="miscellaneous/esp_deep_sleep.png" width=100%>
 
 # The H32
 
@@ -12,7 +12,7 @@ The H32 has a power switch that allows the ESP32 to cut all the power from the b
 
 The following graph shows the H32-board in low-power mode:
 
-<img src="miscellaneous/esp_rtc.png" width=50%>
+<img src="miscellaneous/esp_rtc.png" width=100%>
 
 The measurements shown here have been taken by me using a Nordic Seumiconductors Power Profiler Kit II (no affiliation).
 
