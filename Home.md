@@ -6,6 +6,8 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 
 [[Power Consumption]]
 
+[[The First Start - Captive Portal]]
+
 [[Configuring the Firmware]]
 
 [[User Extensions]]
