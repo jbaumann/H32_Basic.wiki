@@ -39,9 +39,21 @@ Here is a screenshot:<br/>
 
 Configuration of the Voltage Measurements
 
+The H32 can measure battery voltage and external voltage directly. You can measure other voltages as well, but you have to use the extension mechanism (see [[User Extensions]]) to implement this.
+
+Depending on the exact revision of the H32, different pins are used for the voltage measurements. In addition, starting with revision 2 of the H32 a switch allows to turn the voltage divider for the battery measurement on and off. This further reduces  power consumption.
+
+Since the voltage is measured using a voltage divider, and since each ESP32 ADC has its own deviations from a perfect measurement, for both battery and external voltage measurement a polynomial compensation function is offered. This can be configured using a coefficient and a constant. For an explanation read [[Compensating Measurement Errors]].
+
 |Option|Description|
 |---|---|
-|||
+|Battery Measurement Activation Pin|The activation pin turns the voltage divider for the battery measurement on and off. A posivite pin number configures the pin as active high, a negative pin number as active low.|
+|Battery Voltage Compensation Coefficient|This is the coefficient used for compensating the measurement error.|
+|Battery Voltage Compensation Constant|This is the constant used for compensating the measurement error.|
+|Battery Voltage Pin|This is the pin on which the battery voltage is measured.|
+|External Voltage Compensation Coefficient|This is the coefficient used for compensating the measurement error.|
+|External Voltage Compensation Constant|This is the constant used for compensating the measurement error.|
+|External Voltage Pin|This is the pin on which the battery voltage is measured.|
 
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_measurements.png" width=50%>
