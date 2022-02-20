@@ -15,7 +15,7 @@ ThingSpeak offers you different channels with a maximum of 8 data sources each. 
 ThingSpeak uses an API key to restrict access to the data. To configure H32_Basic for ThingSpeak, find the „Write API Key“ on the channel details page. Copy this into the „API Key“ field. The „Additional Data“ field takes the channel number (typically 1). The H32_Basic should now transmit data every time it wakes up and successfully connects to the WiFi.
 
 |Field|Contents|
-|—-|—-|
+|---|---|
 |API Key|Enter the „Write API Key“|
 |Additional Data|Enter the channel number, typically 1|
 
@@ -26,7 +26,7 @@ ThingSpeak uses an API key to restrict access to the data. To configure H32_Basi
 IOTPlotter uses an API key to restrict access to the data, and a Feed ID to identify the specific feed you want to write the data to. Copy the API key provided on the website to the „API Key“ field. The „Additional Data“ field takes the feed id. The H32_Basic should now transmit data every time it wakes up and successfully connects to the WiFi.
 
 |Field|Contents|
-|—-|—-|
+|---|---|
 |API Key|Enter the API Key|
 |Additional Data|Enter the FEED_ID|
 
