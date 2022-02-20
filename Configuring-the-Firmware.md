@@ -61,7 +61,7 @@ Here is a screenshot:<br/>
 # Service Configuration
 The H32_Basic firmware can send its data to different cloud services. These take additional data which can be entered in the *API key field* and the *API Additional Value* field.
 
-Only one cloud service is configurable. MQTT can be used in parallel, though.
+Only one cloud service is configurable. MQTT can be used in parallel, though. See [[Cloud Services]] for details.
 
 |Option|Description|
 |---|---|
