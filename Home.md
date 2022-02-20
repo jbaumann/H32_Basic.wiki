@@ -13,6 +13,8 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 
 [[Configuring the Firmware]]
 
+[[Cloud Services]]
+
 [[Additional Web Pages]]
 
 [[Updating the Firmware]]
