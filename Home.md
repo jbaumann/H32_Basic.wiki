@@ -4,6 +4,8 @@ Here you can find information about the H32_Basic firmware, how to use and confi
 
 [[The H32]]
 
+[[Programming the H32]]
+
 [[Power Consumption]]
 
 [[The First Start - Captive Portal]]
