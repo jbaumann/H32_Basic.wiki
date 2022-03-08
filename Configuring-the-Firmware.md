@@ -37,7 +37,7 @@ This allows us to very finely adjust the backoff algorithm to our needs and to t
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_rtc.png" width=50%>
 
-Configuration of the Voltage Measurements
+# Configuration of the Voltage Measurements
 
 The H32 can measure battery voltage and external voltage directly. You can measure other voltages as well, but you have to use the extension mechanism (see [[User Extensions]]) to implement this.
 
