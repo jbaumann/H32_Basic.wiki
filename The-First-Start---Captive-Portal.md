@@ -15,3 +15,5 @@ Enter the information and click the "Save" button. The device now resets and tri
 If the connection couldn't be established, the device falls back to opening the captive portal.
 
 The device now switches to [[normal operation]], and with the default setting enters low-power mode for 10s before waking up again. Thus you should see a pause for 10s before the LED turns on again for a short while, followed be the next 10s pause.
+
+To initialize the RTC correctly, it is necessary to switch to the portal mode and set the RTC time to the current NTP time. This includes a reset for the RTC, which guarantees a correct initialization of the chip. Otherwise, depending on how fast the voltage rises when inserting the battery the RTC memory might have become corrupted.
