@@ -11,7 +11,7 @@ To install the needed libraries, go to "Tools->Library Manager". In the search f
 
 These are the versions of libraries, core and IDE that I used, newer ones shouldn't be a problem.
 
-||Author|Version|
+|Library|Author|Version|
 |---|---|---|
 |Arduino IDE|Arduino|1.8.19, 2.0.0rc3 (OTA does not work with the prerelease)|
 |ESP32 core|Espressif|2.0.2|
@@ -25,7 +25,7 @@ These are the versions of libraries, core and IDE that I used, newer ones should
 
 # Compiling the Code
 
-Download all the files in the H32_Basic subdirectory and open the corresponding directory in your Arduino IDE. Now change the target board to "ESP21 Dev Module", change the Partition Scheme to "default 4MB with spiffs (1.2MMB APP/1.5MB SPIFFS" if it is not selected already and leave all the other configuration options untouched.
+Download all the files in the H32_Basic subdirectory and open the corresponding directory in your Arduino IDE. Now change the target board to "ESP32 Dev Module", change the Partition Scheme to "default 4MB with spiffs (1.2MMB APP/1.5MB SPIFFS" if it is not selected already and leave all the other configuration options untouched.
 
 Hit the Compile button and after some time the compilation should finish successfully. If not, then check the list of preparations again.
 
