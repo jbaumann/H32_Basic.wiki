@@ -1,6 +1,6 @@
 # Entering the Portal Mode
 
-When the ESP32 turns on it starts to check the button connected to GPIO0 (and the alternative trigger pin if you have configured it). During the execution of its normal loop it checks the button repeatedly, and if it has been pressed for more than a second, it enters the portal mode. If you don't want to wait until the RTC turns the ESP32 on, then press the power button until the LED turns on.
+When the ESP32 turns on it starts to check the button connected to GPIO0 (this button is labelled PROG). You can also use the alternative trigger pin if you have configured it. During the execution of its normal loop it checks the button repeatedly, and if it has been pressed for more than a second, it enters the portal mode. If you don't want to wait until the RTC turns the ESP32 on, then press the power button until the LED turns on.
 
 The small challenge with the default button connected to GPIO0 is that this pin is also used to enter the programming mode, when booting. Thus, if you simply press the button before the ESP32 is turned on by the RTC, then this programming mode is entered when the ESP32 starts execution. So, to enter the portal mode, wait until the LED comes on, and then press the button, and keep it pressed until the LED starts blinking.
 
