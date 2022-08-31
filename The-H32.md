@@ -30,4 +30,10 @@ Other aspects worth mentioning are:
 
 <img src="https://github.com/jbaumann/H32_Basic/wiki/miscellaneous/H32rev2-main_terminal.png" width=100%>
 
+## Pinout of the Rev.2 Programming Connector
 
+<img src="https://github.com/jbaumann/H32_Basic/wiki/miscellaneous/H32-6PIN-FEMALE-PROGRAMMING-HEADER.jpg" width=100%>
+
+## Pinout of the old Rev.1 Programming Connector
+
+<img src="https://github.com/jbaumann/H32_Basic/wiki/miscellaneous/H32-old-programmer-layout.jpg" width=100%>
