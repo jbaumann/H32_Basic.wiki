@@ -1,3 +1,5 @@
+# Board Functionality
+
 The H32 by Burgduino is an ESP32-board with a lot of functionality, most importantly it features a low-power current of only 250nA, which is unbelievably low for an ESP32-board. It reaches this low current by using a power switch to fully separate the ESP32 and connected sensors from power. An RTC can be programmed to turn the system on again after a programmable time.
 
 Here a picture of revision 1:
@@ -18,6 +20,14 @@ Other aspects worth mentioning are:
 * EEPROM for data storage (optional)
 * Prepared for up to 4 voltage dividers to measure external voltages
 
-Here is a graphic detailing this on the board itself:
+# Detailed Graphics
+
+## Board Overview
 
 <img src="https://github.com/jbaumann/H32_Basic/wiki/miscellaneous/H32-REV2-TOPOLOGY.jpg" width=100%>
+
+## Pinout of the Main Terminal
+
+<img src="https://github.com/jbaumann/H32_Basic/wiki/miscellaneous/H32rev2-main_terminal.png" width=100%>
+
+
