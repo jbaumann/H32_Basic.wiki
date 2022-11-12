@@ -13,7 +13,8 @@ The extension mechanism allows you to implement callback functions at specific t
 |init(H32_Measurements &measurements)| This method is called for all extensions when the system is initialized. Here you can initialize your device. The measurements are initialized lazily, if you access them, you get current data, if no extension accesses a measurements, they will be taken on read time|
 |wiFiInitialized(bool wiFiInitialized)| This method is called for all extensions when the WiFi initialization has ended. The boolean signals whether this was successful |
 |read(H32_Measurements &measurements)| This method is executed when the measurements take place.|
-|collect(unordered_map<char *, double> &data)| In this final method all additional data is collected. If you want data to be sent then you have to add your data to the map. The key is a descriptive name, the value is your measurement. Multiple values can be added.|
+|collect(unordered_map<char *, double> &data)| In this method all additional data is collected. If you want data to be sent then you have to add your data to the map. The key is a descriptive name, the value is your measurement. Multiple values can be added.|
+|api_call(char* api_key, char *api_additional, H32_Measurements &measurements, unordered_map<char *, double> &additional_data)| This method allows you to send data using the api_key and the additional information however you like. All data collected is available in the parameters.|
 
 # Registering the Extension
 
