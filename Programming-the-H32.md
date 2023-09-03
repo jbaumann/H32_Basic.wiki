@@ -13,9 +13,10 @@ These are the versions of libraries, core and IDE that I used, newer ones should
 
 |Library|Author|Version|
 |---|---|---|
-|Arduino IDE|Arduino|1.8.19, 2.0.0rc3 (OTA does not work with the prerelease)|
+|Arduino IDE|Arduino|1.8.19, 2.2.1|
 |ESP32 core|Espressif|2.0.2|
-|Adafruit_AHTX0|Adafruit|2.0.1 (adds additional libraries)|
+|Adafruit_AHTX0|Adafruit|2.0.1, until v.2.24.1 (adds additional libraries)|
+|AHTxx|enjoyneering|from 2.25.1 onward (has to be downloaded from https://github.com/enjoyneering/AHTxx)|
 |WiFiManager|tzapu|2.0.9-beta|
 |Thingspeak|Mathworks|2.0.1|
 |PubSubClient|Nick O’Leary|2.8.0|
