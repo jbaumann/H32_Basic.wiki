@@ -17,6 +17,7 @@ These are the versions of libraries, core and IDE that I used, newer ones should
 |ESP32 core|Espressif|2.0.2|
 |Adafruit_AHTX0|Adafruit|2.0.1, until v.2.24.1 (adds additional libraries)|
 |AHTxx|enjoyneering|from 2.25.1 onward (has to be downloaded from https://github.com/enjoyneering/AHTxx)|
+|SparkFun MAX1704x Fuel Gauge Arduino Library|Sparkfun|from 2.25.1 onward|
 |WiFiManager|tzapu|2.0.9-beta|
 |Thingspeak|Mathworks|2.0.1|
 |PubSubClient|Nick O’Leary|2.8.0|
