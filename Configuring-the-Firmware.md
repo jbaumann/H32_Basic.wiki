@@ -113,4 +113,7 @@ Normally, the IP configuration including the DNS server to use will be provided 
 
 Normally you can get this information simply by looking at the WLAN configuration of one of your other systems connected to the same WLAN.
 
-IF you want to remove the manual configuration, simply delete the static IP address and save the configuration. 
+If you want to remove the manual configuration, simply delete the static IP address and save the configuration. 
+
+Here is a screenshot:<br/>
+<img src="miscellaneous/page_config_static_ip.png" width=50%>
