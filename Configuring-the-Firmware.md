@@ -100,3 +100,17 @@ The NTP configuration allows you to set the NTP server from which you request th
 
 Here is a screenshot:<br/>
 <img src="miscellaneous/page_config_ntp.png" width=50%>
+
+# Static IP Configuration
+
+Normally, the IP configuration including the DNS server to use will be provided via DHCP. If you want to minimize the time it takes to connect to the WLAN, you can set them manually instead. The disadvantage is, that with every change of your network you have to adjust this data manually to ensure that system can connect and that it can lookup DNS names. Please verify that your system gets a unique IP address, otherwise you *will* have problems.
+|Option|Description|
+|---|---|
+|Static IP Address| The IP address of the system|
+|Static IP Gateway| The IP address of the gateway (normally your router)|
+|Static Subnet Mask| The subnet mask to be used |
+|Static DNS| The IP address of the DNS server to be used (the Google DNS resolver 8.8.8.8 is pre-configured)|
+
+Normally you can get this information simply by looking at the WLAN configuration of one of your other systems connected to the same WLAN.
+
+IF you want to remove the manual configuration, simply delete the static IP address and save the configuration. 
