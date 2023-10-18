@@ -116,4 +116,4 @@ Normally you can get this information simply by looking at the WLAN configuratio
 If you want to remove the manual configuration, simply delete the static IP address and save the configuration. 
 
 Here is a screenshot:<br/>
-<img src="miscellaneous/page_config_static_ip.png" width=50%>
+<img src="miscellaneous/pagE_config_static_ip.png" width=50%>
